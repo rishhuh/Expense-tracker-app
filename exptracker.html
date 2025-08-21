@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="../dist/style.css" rel="stylesheet">
+    <title>Expense Tracker</title>
+</head>
+<body class = "bg-gray-300 h-screen flex items-center justify-center">
+    <div class = "bg-white px-6 shadow-md rounded-lg w-80 py-4 space-y-4">
+        <h1 class = "mt-4 text-center font-bold text-2xl mb-1">Expense Tracker</h1>
+        <p id = "balance" class = "font-semibold text-xl text-center">Balance:₹0</p>
+
+    <input type="text"
+    placeholder="Enter description"
+    id = "description"
+    class = "border rounded-lg w-full px-3 py-2 mb-2"
+    />
+    <input type="number"
+    placeholder="Enter amount(use-for expense)"
+    id = "amount"
+    class = "border rounded-lg w-full px-3 py-2 mb-2"
+    />
+
+    <button id = "addBTN" class = "bg-blue-600 hover:bg-blue-800 px-4 py-2 rounded-lg w-full text-white">Add Transaction</button>
+
+    <ul id="transactionList" class="space-y-2 max-h-40 overflow-y-auto">
+  <!-- transactions will be added here -->
+</ul>
+
+    
+    </div>
+    <!-- This makes sure Tailwind includes the classes -->
+<div class="hidden">
+  bg-green-100 bg-red-100 text-red-600 font-bold flex justify-between items-center p-2 rounded-lg
+</div>
+
+    
+</body>
+<script src="./exptracker.js"></script>
+</html>
